@@ -1,5 +1,4 @@
 CSS
-
 html,
 body {
   background: #100d17;
@@ -1881,40 +1880,6 @@ html body #outer #footer {
   position: relative !important;
 }
 
-html body #outer #footer .module:last-child {
-  position: static !important;
-}
-
-html body #outer #footer .module:last-child::after {
-  content: "FOOL!";
-  position: absolute;
-  right: 15px;
-  bottom: 10px;
-  width: 100px;
-  height: 115px;
-  padding: 45px 20px 0 0 !important;
-  background-image: url("https://i.postimg.cc/KzNB9NDQ/excalibur.png");
-  background-size: 85px auto !important;
-  background-position: center 5px !important;
-  background-repeat: no-repeat;
-  color: transparent;
-  font-family: Georgia, serif;
-  font-size: 13px !important;
-  font-weight: bold;
-  text-align: center !important;
-  text indent: 0 !important;
-  line-height: 20px !important;
-  box-sizing: border-box !important;
-  opacity: .45;
-}
-
-html body #outer #footer .module:last-child:hover::after {
-  opacity: 1 !important;
-  color: #F4D36B !important;
-  text-shadow: 0 0 8px #F4D36B !important;
-  filter: drop-shadow(0 0 6px #F4D36B) !important;
-}
-
 html body #outer #chapters .chapter .preface h3.title::after,
 html body #outer #chapters .chapter .preface h2.title::after {
   content: "";
@@ -2252,4 +2217,98 @@ html body #outer #main.works-index.dashboard.filtered > form.filters {
   box-sizing: border-box !important;
 }
 
- 
+html body #outer #footer {
+  position: relative !important;
+}
+
+html body #outer #footer .module:last-child::after {
+  content: none !important;
+}
+
+html body #outer #footer > h3.landmark {
+  position: absolute !important;
+  top: auto !important;
+  left: auto !important;
+  right: 15px !important;
+  bottom: 10px !important;
+  width: 100px !important;
+  height: 115px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  clip: auto !important;
+  overflow: visible !important;
+  visibility: visible !important;
+  display: block !important;
+  font-size: 0 !important;
+  z-index: 5 !important;
+}
+
+html body #outer #footer > h3.landmark::after {
+  content: "FOOL!" !important;
+  display: block !important;
+  width: 100px !important;
+  height: 115px !important;
+  padding: 45px 20px 0 0 !important;
+  box-sizing: border-box !important;
+  background-image: url("https://i.postimg.cc/KzNB9NDQ/excalibur.png");
+  background-size: 85px auto !important;
+  background-position: center 5px !important;
+  background-repeat: no-repeat !important;
+  color: transparent !important;
+  font-family: Georgia, serif !important;
+  font-size: 13px !important;
+  font-weight: bold !important;
+  text-align: center !important;
+  text-indent: 0 !important;
+  line-height: 20px !important;
+  opacity: .45 !important;
+}
+
+html body #outer #footer > h3.landmark:hover::after {
+  opacity: 1 !important;
+  color: #F4D36B !important;
+  text-shadow: 0 0 8px #F4D36B !important;
+  filter: drop-shadow(0 0 6px #F4D36B) !important;
+}
+
+html body #outer #footer > h3.landmark {
+  clip: auto !important;
+  text-indent: 0 !important;
+  color: transparent !important;
+  opacity: 1 !important;
+  overflow: visible !important;
+  max-height: none !important;
+  max-width: none !important;
+  background: transparent !important;
+  border: none !important;
+}
+
+html body #outer #footer > h3.landmark::after {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  visibility: visible !important;
+  display: block !important;
+}
+
+html body #outer #footer > h3.landmark {
+  z-index: 999 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+html body #outer #footer > h3.landmark::after {
+  z-index: 999 !important;
+  background-image: url("https://i.postimg.cc/KzNB9NDQ/excalibur.png") !important;
+  opacity: .45 !important;
+  visibility: visible !important;
+}
+
+html body #outer #footer > h3.landmark:hover::after {
+  opacity: 1 !important;
+  color: #F4D36B !important;
+  text-shadow: 0 0 8px #F4D36B !important;
+  filter: drop-shadow(0 0 6px #F4D36B) !important;
+}
+
+
